@@ -1,0 +1,43 @@
+# Machine-local configuration and credentials
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+local.properties
+*.jks
+*.p12
+*.pem
+*.keystore
+*.key
+*.mobileprovision
+*.log
+*.sqlite*
+*.db
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+app/data/
+
+# Local Gradle, Android and Mac build state
+.gradle*/
+.kotlin/
+build/
+*.app/
+*.apk
+*.aab
+mobile-app/verified/.promotion.lock
+mobile-app/verified/source-snapshot.zip
+mobile-app/verified/artifacts/
+mobile-app/verified/previous.apk
+
+# Large model binaries are distributed with the offline GitHub release.
+mobile-app/models-cache/**/*.onnx
+mobile-app/models-cache/**/*.litertlm
+mobile-app/models-cache/**/*.tflite
+
+# Internal research notes and planning briefs
+/research/
+/VISIONHACK-*.md

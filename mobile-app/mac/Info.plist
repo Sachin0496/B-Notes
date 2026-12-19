@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>CFBundleExecutable</key><string>Glasses</string>
+    <key>CFBundleName</key><string>B-Notes Glasses</string>
+    <key>CFBundleIdentifier</key><string>com.lenskart.bnotes.glasses</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>NSBluetoothAlwaysUsageDescription</key><string>Act as the B Lens glasses over Bluetooth so your Android phone can connect, even in airplane mode.</string>
+    <key>NSMicrophoneUsageDescription</key><string>Stream the Mac microphone to your connected Android phone after you tap Connect glasses.</string>
+</dict></plist>

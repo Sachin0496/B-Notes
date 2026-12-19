@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.BNotes" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#141415</item>
+        <item name="android:statusBarColor">#0F0F10</item>
+        <item name="android:navigationBarColor">#0F0F10</item>
+    </style>
+</resources>
