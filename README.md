@@ -2,7 +2,7 @@
 
 B-Notes turns an in-person conversation into speaker-labeled notes, decisions and follow-ups on an Android phone. If someone changes “Friday” to “Monday,” you can open the task and replay the words behind the change. A request without an owner stays unassigned.
 
-[Presentation (PDF)](presentation/B-Notes.pdf) · [Editable slides](presentation/B-Notes.pptx) · [Phone test results](mobile-app/verified/Validation.md) · [Android setup](mobile-app/README.md)
+[Presentation (PDF)](presentation/B-Notes.pdf) · [Editable slides](presentation/B-Notes.pptx) · [Phone test results](mobile-app/verified/Validation.md) · [Android setup](mobile-app/README.md) · [Third-party notices](mobile-app/THIRD-PARTY.md)
 
 <p>
   <img src="mobile-app/screenshots/live-transcript.png" width="23%" alt="Live transcript on Android">

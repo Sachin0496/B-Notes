@@ -1,0 +1,13 @@
+Hinglish spelling vocabulary
+
+Some spelling pairs were identified using AI4Bharat's IndicVoices data
+https://huggingface.co/datasets/ai4bharat/IndicVoices
+and the mixed-script training annotations in
+https://huggingface.co/datasets/dianavdavidson/indicvoices-hinglish-spontaneous
+
+IndicVoices is licensed under Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Training word alignments were aggregated, filtered, normalized, reviewed
+and expanded with additional spellings. No audio or full utterances from
+these datasets are distributed in the app.
