@@ -12,6 +12,8 @@ The glasses speak a small versioned API, `blens/1`. See [protocol/BLENS-API.md](
 
 ## Verified offline build
 
+**Fresh GitHub checkout** — run `python3 scripts/restore_offline.py` from this directory on a connected Mac once. It downloads the APK, matching source snapshot, companion and model files from the [offline release](https://github.com/Sachin0496/B-Notes/releases/tag/offline-v1) and verifies them. Use `python3 scripts/restore_offline.py --check` to check an existing copy without network access. The Android app itself needs no Internet permission.
+
 Keep `verified/` inside `mobile-app/`. It uses the local models, scripts and sample audio in the parent folder. Run **verified/Install B-Notes.command** with an unlocked Android phone connected over USB. The installer checks the APK against its archived hash, then copies the app and any missing model files. The APK alone does not include the models. No account or online model download is needed with the supplied cache.
 
 For Bluetooth use **verified/B-Notes Glasses.app** with the matching phone build. Quit any older companion before opening this one so only one B Lens peripheral is advertising. Pair the intended devices when prompted. The phone microphone works independently of the companion.
